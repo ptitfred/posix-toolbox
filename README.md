@@ -49,7 +49,7 @@ best supported way to use it as it sources scripts for you:
 ```nix
 {
   inputs = {
-    home-manager.url = "github:nix-community/home-manager/release-26.05";
+    home-manager.url = "github:nix-community/home-manager/release-26.11";
     ptitfred-posix-toolbox.url = "github:ptitfred/posix-toolbox";
   };
 
@@ -88,7 +88,7 @@ The `your-home.nix` file might contain:
 You could then use it on your machine with the switch command:
 
 ```bash
-nix run home-manager/release-26.05 -- switch --flake .#frederic
+nix run home-manager/release-26.11 -- switch --flake .#frederic
 ```
 
 You can learn more about home-manager via [their official documentation](https://nix-community.github.io/home-manager)
